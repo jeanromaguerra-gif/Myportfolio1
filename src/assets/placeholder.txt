@@ -1,2 +1,9 @@
-Replace these with your images: project-1.jpg, project-2.jpg, project-3.jpg
-You can drop your images here and update paths in src/data/projects.js if needed.
+Place your full-size images here with these names: `project-1.jpg`, `project-2.jpg`, `project-3.jpg`.
+
+After copying them in, run:
+
+  npm run images:build
+
+This will create optimized JPG + WebP variants (e.g., `project-1-400.jpg`, `project-1-800.jpg`, `project-1-800.webp`) which `Projects.jsx` will use automatically if present.
+
+I added SVG placeholders so thumbnails show immediately; replace them with real images to get full-quality renders.
