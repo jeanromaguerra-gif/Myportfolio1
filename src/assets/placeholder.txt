@@ -1,0 +1,2 @@
+Replace these with your images: project-1.jpg, project-2.jpg, project-3.jpg
+You can drop your images here and update paths in src/data/projects.js if needed.
